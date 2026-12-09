@@ -1008,7 +1008,7 @@ var WG_CONFIG = {
     a.className = "al-brand";
     a.href = "/";
     a.innerHTML =
-      '<span class="al-brand-plate al-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="7.5"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(-24 20 20)"/><path class="al-dot" d="M31 6.5l1.2 3.3 3.3 1.2-3.3 1.2L31 15.5l-1.2-3.3-3.3-1.2 3.3-1.2z"/></svg></span><span class="al-brand-name">Head In The Clouds<small>Terra-616 \u00b7 New York</small></span>';
+      '<span class="al-brand-plate al-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="7.5"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(-24 20 20)"/><path class="al-dot" d="M31 6.5l1.2 3.3 3.3 1.2-3.3 1.2L31 15.5l-1.2-3.3-3.3-1.2 3.3-1.2z"/></svg></span><span class="al-brand-name">head in the clouds<small>Marvel \u00b7 DC \u00b7 un solo cielo</small></span>';
     bar.insertBefore(a, bar.firstChild);
     var t = document.querySelector(".wg-theme-btn"),
       right = bar.querySelector("ul.right");

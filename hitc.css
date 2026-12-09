@@ -3918,3 +3918,39 @@ body#board .stats .mtitle, body#board .stats h2{font:italic 800 20px/1 var(--f-d
 
 /* ---------- l'ingresso riservato, rifinito ---------- */
 @media (prefers-reduced-motion:reduce){.hc-scroll, .hc-shot img, .hc-mist i, .hc-tick .ex-ticker-in, .hc-down::after{animation:none!important}}
+
+/* =====================================================================
+   v2: ritocchi dopo il primo giro sul forum vero
+   ===================================================================== */
+.container>ul.tabs.left, .container>ul.tabs.top:not(:has(li)){display:none!important}
+.hc-frame{z-index:1}
+.hc-shot{z-index:2}
+.hc-no{z-index:3}
+.hc-scroll{text-align:left}
+.hc-mist i{background:radial-gradient(closest-side, rgba(236,230,246,.42), rgba(236,230,246,.12) 55%, transparent)}
+.hc-strip, .hc-strip *{text-align:left}
+.hc-strip, .hc-faces, .hc-census, .hc-papers{justify-items:stretch}
+.hc-strip>*, .hc-census>*, .hc-faces>*, .hc-papers>*{width:auto; justify-self:stretch}
+.hc-census>div, .hc-census>div *{text-align:center}
+.hc-face.is-wait{width:auto!important; height:auto!important; min-height:96px}
+.hc-me .hc-face.is-wait{width:54px!important; height:54px!important; min-height:0}
+.is-bugle p:first-of-type::first-letter{float:none; margin:0; font:inherit; color:inherit}
+.is-bugle .hc-by+p::first-letter{float:left; margin:4px 8px 0 0; font:900 3.1em/.8 var(--f-display); color:var(--mv)}
+/* la nuvola: titolo, descrizione, poi luoghi o battuta, tutto a sinistra */
+.wg-card .wg-card-top{align-items:flex-start!important; text-align:left!important}
+.wg-card .wg-card-top>*{order:0!important; text-align:left!important; align-self:stretch}
+.wg-card .wg-card-top .hc-tags, .wg-card .wg-card-top .hc-quote{order:5!important}
+/* le discussioni: niente titolo fantasma sovrapposto */
+#topic .topic .av-thead .mtitle::before{content:none!important}
+/* il nastro in fondo al messaggio, leggibile sulla nuvola */
+.al3-post tr.center>td.right :is(.av-rib, .av-rib *, .av-rib-b, .av-rib-l, .av-place){color:var(--cloud-muted)!important}
+.al3-post tr.center>td.right .av-rib-line, .al3-post tr.center>td.right .av-rib::before{background:var(--cloud3)!important}
+/* la scheda galleggia sul buio, senza cornice chiara intorno */
+li.post.al3-is-sheet td.right, li.post.al3-is-sheet .al3-sheet-wrap{background:transparent!important}
+li.post td.right{text-align:left}
+html body .ex-ds .ex-abil, html body .ex-ds .ex-cnt{justify-items:stretch!important}
+html body .ex-ds .ex-abil>*, html body .ex-ds .ex-cnt>*{justify-self:stretch!important; margin-left:0!important; margin-right:0!important; width:auto!important}
+html body .ex-ds .al-box-h{font:italic 800 24px/1.1 var(--f-display)!important; letter-spacing:-.015em!important; text-transform:lowercase!important}
+/* testata della sezione: la foto diventa viola (luminosita' sopra la prugna) */
+html .wg-sec-head, html.wg-light .wg-sec-head{background-color:#3a2e4a!important; background-blend-mode:normal, normal, luminosity!important}
+.wg-card .wg-card-bar{background-color:#2a2136!important}
