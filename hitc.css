@@ -3969,3 +3969,5 @@ html.wg-light body .olf-chips span{color:var(--cloud-soft)!important; border-col
 html.wg-light body .olf-chips .ex-al{color:var(--cloud-ink)!important}
 html.wg-light .ex-al.is-eroe::before{background:var(--cloud-ink)!important}
 html.wg-light .av-pic, html.wg-light .al-pc-pic{box-shadow:0 0 0 1px var(--cloud3), 0 18px 36px rgba(40,34,52,.25)!important}
+/* v4: le statistiche della scheda a tutta larghezza */
+html body .ex-ds .ex-stats.is-big, html body .ex-ds .ex-abil, html body .ex-ds .ex-cnt{width:100%!important; max-width:none!important; margin-left:0!important; margin-right:0!important; box-sizing:border-box}
