@@ -3954,3 +3954,18 @@ html body .ex-ds .al-box-h{font:italic 800 24px/1.1 var(--f-display)!important; 
 /* testata della sezione: la foto diventa viola (luminosita' sopra la prugna) */
 html .wg-sec-head, html.wg-light .wg-sec-head{background-color:#3a2e4a!important; background-blend-mode:normal, normal, luminosity!important}
 .wg-card .wg-card-bar{background-color:#2a2136!important}
+/* v3 */
+html body .hc-census>div, html body .hc-strip>.hc-col, html body .hc-papers>.hc-paper{justify-self:stretch!important; margin-left:0!important; margin-right:0!important; width:auto!important}
+html.wg-light{--bg-filter:grayscale(1) sepia(.25) hue-rotate(215deg) saturate(1.3) brightness(1.55) contrast(.72) opacity(.7)}
+html.wg-light body::after{background:var(--grain), linear-gradient(180deg, rgba(244,242,247,.5), rgba(236,233,241,.35) 40%, rgba(236,233,241,.6))!important}
+html.wg-light body .al-side-tab{background:var(--plum2)!important}
+html.wg-light .hc-claim b{color:var(--plum)}
+/* giorno: la colonna del personaggio resta chiara, con l'inchiostro scuro */
+html.wg-light body .al3-post tr.center>td.left{background:var(--cloud2)!important}
+html.wg-light body .al3-post tr.center>td.left :is(.al-pc-name a, .al-pc-name, .ex-mm b, .ex-mm-c b){color:var(--cloud-ink)!important}
+html.wg-light body .al3-post tr.center>td.left :is(.ex-mm span, .ex-mm-c, .al-pc-acc span){color:var(--cloud-muted)!important}
+html.wg-light body .al3-post tr.center>td.left .ex-mm>div{background:#fff!important; border-color:var(--cloud3)!important}
+html.wg-light body .olf-chips span{color:var(--cloud-soft)!important; border-color:var(--cloud3)!important}
+html.wg-light body .olf-chips .ex-al{color:var(--cloud-ink)!important}
+html.wg-light .ex-al.is-eroe::before{background:var(--cloud-ink)!important}
+html.wg-light .av-pic, html.wg-light .al-pc-pic{box-shadow:0 0 0 1px var(--cloud3), 0 18px 36px rgba(40,34,52,.25)!important}
